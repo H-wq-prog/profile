@@ -8,8 +8,8 @@ This is a solution to the [3-column preview card component challenge on Frontend
   - [The challenge](#the-challenge)
   - [Screenshot](sk1.png)
   - [Screenshot](sk2.png)
-  - [Links](#links)
-- [My process](#my-process)
+  - [Links](https://github.com/H-wq-prog/profile.git)
+- [My process](https://h-wq-prog.github.io/profile/)
   
 ### Built with
 
